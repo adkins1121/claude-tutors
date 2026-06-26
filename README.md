@@ -12,9 +12,9 @@ These skills are engineered against exactly that. They make *you* do the thinkin
 
 | Skill | What it is |
 |-------|-----------|
-| [`tutor`](./tutor/) | Universal tutor for any subject. The shared engine below, plus a *path mode* for "I want to learn X." Used as the fallback when no specialist is installed. |
-| [`math-tutor`](./math-tutor/) | Math, algebra through calculus, probability, and linear algebra — with a catalog of the specific misconceptions learners hold at each topic. |
-| [`programming-tutor`](./programming-tutor/) | Programming, language-agnostic. Built on the *notional machine* (most bugs are a wrong model of execution) and teaches debugging as a scientific method, not random trial-and-error. |
+| [`tutor`](./skills/tutor/) | Universal tutor for any subject. The shared engine below, plus a *path mode* for "I want to learn X." Used as the fallback when no specialist is installed. |
+| [`math-tutor`](./skills/math-tutor/) | Math, algebra through calculus, probability, and linear algebra — with a catalog of the specific misconceptions learners hold at each topic. |
+| [`programming-tutor`](./skills/programming-tutor/) | Programming, language-agnostic. Built on the *notional machine* (most bugs are a wrong model of execution) and teaches debugging as a scientific method, not random trial-and-error. |
 
 ## How they actually work
 
@@ -27,7 +27,19 @@ Grounded in Skemp's relational understanding, du Boulay's notional machine, PRIM
 
 ## Install
 
-1. Download a skill folder as a ZIP — open it (e.g. [`math-tutor`](./math-tutor/)), click the green **Code** button → **Download ZIP**.
+### As a Claude Code plugin (all three skills at once)
+
+The repo is a Claude Code plugin. To try it locally without a marketplace, point Claude Code at the directory:
+
+```bash
+claude --plugin-dir /path/to/claude-tutors
+```
+
+All three tutor skills load automatically, and Claude invokes the right one when you study. After editing a skill, run `/reload-plugins` to pick up changes without restarting.
+
+### As a single skill on claude.ai
+
+1. Download a skill folder as a ZIP — open it (e.g. [`math-tutor`](./skills/math-tutor/)), click the green **Code** button → **Download ZIP**.
 2. In [claude.ai](https://claude.ai): **Settings → Customize → Skills → +** → **Upload a skill**, then upload the ZIP.
 3. Done — Claude uses it automatically when you study.
 
