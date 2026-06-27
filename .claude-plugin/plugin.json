@@ -1,0 +1,17 @@
+{
+  "name": "claude-tutors",
+  "description": "Skills that make Claude tutor the way the best human teachers do — guiding you to the answer instead of handing it over. Includes a universal tutor plus math and programming specialists, each built on established education research.",
+  "version": "0.1.0",
+  "author": {
+    "name": "claude-tutors contributors"
+  },
+  "homepage": "https://github.com/adkins1121/claude-tutors",
+  "repository": "https://github.com/adkins1121/claude-tutors",
+  "license": "MIT",
+  "keywords": [
+    "education",
+    "tutor",
+    "learning",
+    "skills"
+  ]
+}
